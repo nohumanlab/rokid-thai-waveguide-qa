@@ -1,0 +1,17 @@
+{
+  "name": "nohumanlab-rokid-thai-companion",
+  "version": "0.1.0",
+  "description": "Thai-native AIUI companion agent with 4-level Thai waveguide typography safety for Rokid Glasses.",
+  "license": "MIT",
+  "author": "NoHuman Lab <hello@nohumanlab.com>",
+  "homepage": "https://nohumanlab.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nohumanlab/rokid-thai-waveguide-qa"
+  },
+  "scripts": {
+    "check": "npx --yes @yodaos-pkg/aix-cli check .",
+    "pack": "npx --yes @yodaos-pkg/aix-cli pack . -o nohumanlab-thai-companion.aix"
+  },
+  "dependencies": {}
+}

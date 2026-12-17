@@ -1,0 +1,6 @@
+target/
+*.aix
+node_modules/
+preview.html
+artifacts/
+.DS_Store

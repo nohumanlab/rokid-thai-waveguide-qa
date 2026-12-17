@@ -1,0 +1,28 @@
+[package]
+name = "thai-waveguide-qa"
+version = "0.1.0"
+edition = "2024"
+description = "Pure-Rust Thai 4-level diacritic waveguide QA harness and monochrome-green HUD preview renderer for Rokid AR glasses."
+license = "MIT"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dependencies]
+resvg = "0.45"
+rustybuzz = "0.20.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+ttf-parser = "0.25.1"
+unicode-normalization = "0.1"
+unicode-segmentation = "1.12"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

@@ -1,0 +1,6 @@
+README.md
+tests/
+*.aix
+*.log
+.git/
+node_modules/

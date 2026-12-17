@@ -1,0 +1,25 @@
+{
+  "agentName": "NoHuman Thai AR Companion",
+  "agentDesc": "Thai-native AR translation, transit guidance, and 4-level Thai waveguide typography QA companion for Rokid Glasses.",
+  "pages": [
+    "pages/index/index"
+  ],
+  "entryPagePath": "pages/index/index",
+  "permissions": [
+    "RECORD_AUDIO",
+    "GEOLOCATION"
+  ],
+  "fonts": [
+    {
+      "family": "Noto Sans Thai",
+      "src": "assets/fonts/NotoSansThai-Regular.ttf"
+    },
+    {
+      "family": "Noto Sans Thai Bold",
+      "src": "assets/fonts/NotoSansThai-Bold.ttf"
+    }
+  ],
+  "window": {
+    "navigationBarTitleText": "Thai AR Companion"
+  }
+}
